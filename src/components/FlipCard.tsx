@@ -93,7 +93,7 @@ export function FlipCard({
         }`}
       >
         {/* FRONT (FACE DOWN) */}
-        <div className="card-face overflow-hidden rounded-2xl border border-[#D4AF37]/40 bg-[#121318] shadow-2xl">
+        <div className="card-face card-face-front overflow-hidden rounded-2xl border border-[#D4AF37]/40 bg-[#121318] shadow-2xl">
           {!imgError ? (
             <img
               src="/src/assets/images/card_back_crest_1795689484236.jpg"
@@ -116,7 +116,7 @@ export function FlipCard({
             </div>
 
             <div className="my-auto flex flex-col items-center text-center">
-              <div className="mb-3 flex h-12 w-12 items-center justify-center rounded-full border border-[#D4AF37]/50 bg-[#0C0D10]/80 backdrop-blur-sm">
+              <div className="mb-3 flex h-12 w-12 items-center justify-center rounded-xl border border-[#D4AF37]/50 bg-[#0C0D10]/95">
                 <Eye className="h-5 w-5 text-[#D4AF37]" />
               </div>
               <p className="text-xs tracking-wide text-[#C9C1B2]">Turno secreto de</p>
@@ -125,7 +125,7 @@ export function FlipCard({
               </h3>
             </div>
 
-            <div className="flex items-center justify-center gap-2 rounded-xl border border-[#D4AF37]/35 bg-[#0C0D10]/85 px-4 py-3 text-sm font-medium text-[#F3E5AB] backdrop-blur-sm">
+            <div className="flex items-center justify-center gap-2 rounded-xl border border-[#D4AF37]/35 bg-[#0C0D10]/95 px-4 py-3 text-sm font-medium text-[#F3E5AB]">
               <RotateCw className="h-4 w-4 text-[#D4AF37]" />
               <span>Toca la carta para voltear</span>
             </div>
