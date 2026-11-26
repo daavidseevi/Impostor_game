@@ -1,0 +1,6 @@
+{
+  "name": "El Impostor — Datos Reales",
+  "description": "Juego social de deducción con datos reales de historia, humor negro, humor y curiosidades. Juega en local pasando el dispositivo o en salas online en tiempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
